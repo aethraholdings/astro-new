@@ -8,9 +8,20 @@ import {
   Star,
   ChevronLeft,
   ChevronRight,
+  Zap,
+  BarChart3,
+  Flower2,
+  MapPin,
+  Phone,
+  MessageCircle,
+  Instagram,
+  Youtube,
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { BLOG_POSTS, TESTIMONIALS } from '../data/siteData';
+import { LotusMark } from './Navbar';
+
+const WHATSAPP_NUMBER = '919800000000'; // Replace with Swathi's 10-digit WhatsApp number (keep 91 prefix)
 
 export default function MobileSections({ onOpenBooking, onOpenBlog }) {
   const [reviewIdx, setReviewIdx] = useState(0);
@@ -107,13 +118,13 @@ export default function MobileSections({ onOpenBooking, onOpenBlog }) {
         <div className="px-2 flex flex-col items-center gap-1.5">
           <ShieldCheck className="w-5 h-5 text-gold-300" />
           <span className="text-[11px] font-sans leading-tight text-gold-100/90">
-            Trusted &amp; Confidential
+            Trusted & Confidential
           </span>
         </div>
         <div className="px-2 flex flex-col items-center gap-1.5">
           <UserCheck className="w-5 h-5 text-gold-300" />
           <span className="text-[11px] font-sans leading-tight text-gold-100/90">
-            Online &amp; In-Person (Howrah)
+            Online & In-Person (Howrah)
           </span>
         </div>
       </section>
@@ -162,7 +173,7 @@ export default function MobileSections({ onOpenBooking, onOpenBlog }) {
         <div className="flex items-center justify-center gap-2">
           <div className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#c9a370]" />
           <h3 className="font-serif text-[19px] font-bold text-[#350d13] whitespace-nowrap">
-            Client Reviews &amp; Testimonials
+            Client Reviews & Testimonials
           </h3>
           <div className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#c9a370]" />
         </div>
@@ -261,8 +272,8 @@ export default function MobileSections({ onOpenBooking, onOpenBlog }) {
         </div>
       </section>
 
-      {/* 6. Bottom Gold CTA Pill */}
-      <div className="pt-1">
+      {/* 6. Bottom Gold CTA Pill + Mobile Footer */}
+      <footer className="pt-2 space-y-6">
         <button
           type="button"
           onClick={() => onOpenBooking('1-Year Kundli Analysis')}
@@ -271,7 +282,108 @@ export default function MobileSections({ onOpenBooking, onOpenBlog }) {
           <Calendar className="w-4 h-4" />
           <span>Book Your Consultation Now →</span>
         </button>
-      </div>
+
+        {/* 3 Value Pillars (Matches Desktop Footer) */}
+        <div className="grid grid-cols-3 divide-x divide-gold-300/20 rounded-2xl border border-gold-300/20 bg-[#170308]/80 py-3.5 text-center">
+          <div className="flex flex-col items-center gap-1 px-2">
+            <Zap className="w-4 h-4 text-gold-300" />
+            <span className="text-[11px] font-sans text-gold-100">Clarity</span>
+          </div>
+          <div className="flex flex-col items-center gap-1 px-2">
+            <BarChart3 className="w-4 h-4 text-gold-300" />
+            <span className="text-[11px] font-sans text-gold-100">Better Decisions</span>
+          </div>
+          <div className="flex flex-col items-center gap-1 px-2">
+            <Flower2 className="w-4 h-4 text-gold-300" />
+            <span className="text-[11px] font-sans text-gold-100">Long-Term Harmony</span>
+          </div>
+        </div>
+
+        {/* 2-Column Navigation & Services */}
+        <div className="grid grid-cols-2 gap-6 border-t border-gold-300/20 pt-5 text-left">
+          <div className="space-y-2">
+            <p className="text-[10.5px] font-sans font-bold uppercase tracking-[0.2em] text-gold-300">
+              Consultations
+            </p>
+            <ul className="space-y-1.5 text-[12.5px] font-sans text-[#ecdcc4]/85">
+              <li><Link to="/yearly-kundli-analysis/" className="hover:text-gold-200">1-Year Kundli Analysis</Link></li>
+              <li><Link to="/vedic-astrology/" className="hover:text-gold-200">Vedic Astrology</Link></li>
+              <li><Link to="/kundli-matching/" className="hover:text-gold-200">Kundli Matching</Link></li>
+              <li><Link to="/vastu-consultation/" className="hover:text-gold-200">Vastu Consultation</Link></li>
+              <li><Link to="/palmistry/" className="hover:text-gold-200">Palmistry (हस्तरेखा)</Link></li>
+              <li><Link to="/reiki-healing/" className="hover:text-gold-200">Reiki & Tantra Puja</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-2">
+            <p className="text-[10.5px] font-sans font-bold uppercase tracking-[0.2em] text-gold-300">
+              Explore & Connect
+            </p>
+            <ul className="space-y-1.5 text-[12.5px] font-sans text-[#ecdcc4]/85">
+              <li><Link to="/about-swathi/" className="hover:text-gold-200">About Swathi</Link></li>
+              <li><Link to="/shop/" className="hover:text-gold-200">Sacred Store</Link></li>
+              <li><Link to="/blog/" className="hover:text-gold-200">Knowledge Blog</Link></li>
+              <li><Link to="/contact/" className="hover:text-gold-200">Contact & Howrah Visit</Link></li>
+            </ul>
+
+            <div className="pt-2 space-y-1 text-[11px] text-[#e5cfb0]/80">
+              <p className="flex items-center gap-1.5">
+                <MapPin className="w-3.5 h-3.5 text-gold-300 shrink-0" />
+                <span>Howrah, West Bengal</span>
+              </p>
+              <p className="flex items-center gap-1.5">
+                <Phone className="w-3.5 h-3.5 text-gold-300 shrink-0" />
+                <span>Video & Call (All India)</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* WhatsApp + Social Row */}
+        <div className="flex items-center justify-between gap-3 rounded-xl border border-gold-300/25 bg-[#2a0710] px-4 py-3">
+          <a
+            href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+              'Namaste Swathi, I would like to book a consultation.'
+            )}`}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 text-xs font-sans font-semibold text-gold-100"
+          >
+            <MessageCircle className="w-4 h-4 text-gold-300" />
+            <span>Chat on WhatsApp</span>
+          </a>
+
+          <div className="flex items-center gap-3 text-gold-200/85">
+            <Link to="/contact/" aria-label="Instagram" className="hover:text-gold-100">
+              <Instagram className="w-4 h-4" />
+            </Link>
+            <Link to="/contact/" aria-label="YouTube" className="hover:text-gold-100">
+              <Youtube className="w-4 h-4" />
+            </Link>
+          </div>
+        </div>
+
+        {/* Brand Sign-Off & Legal Links */}
+        <div className="border-t border-gold-300/15 pt-4 text-center space-y-2">
+          <div className="inline-flex items-center gap-2">
+            <LotusMark className="w-7 h-6" />
+            <span className="font-display text-base tracking-[0.14em] text-gold-100 font-semibold">
+              ASTROSWATHI<sup className="text-[9px] text-gold-300">®</sup>
+            </span>
+          </div>
+          <p className="font-serif italic text-[11px] text-gold-200/75">
+            — Beyond Everything, Within Everything —
+          </p>
+          <div className="flex justify-center gap-3 text-[10.5px] text-[#e5cfb0]/65">
+            <Link to="/contact/" className="hover:text-gold-200">Privacy Policy</Link>
+            <span>•</span>
+            <Link to="/contact/" className="hover:text-gold-200">Terms & Refund Policy</Link>
+          </div>
+          <p className="text-[10px] text-[#e5cfb0]/50">
+            © {new Date().getFullYear()} ASTROSWATHI. All rights reserved.
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }
