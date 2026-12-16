@@ -42,7 +42,7 @@ export default function HeroSection({ onOpenBooking, onOpenVideo }) {
         <div className="hidden lg:grid lg:grid-cols-12 items-center gap-6">
           <div className="col-span-7 space-y-5">
             <p className="text-[11.5px] font-sans tracking-[0.26em] text-gold-300 uppercase">
-              Vedic Astrology &nbsp;•&nbsp; Vastu &nbsp;•&nbsp; Reiki &nbsp;•&nbsp; Tantra
+              Reiki Master &nbsp;•&nbsp; Tantra &nbsp;•&nbsp; Vastu &nbsp;•&nbsp; Vedic Astrology
             </p>
 
             <h1 className="font-serif text-[56px] xl:text-[62px] leading-[1.06] font-semibold text-gold-grad">
@@ -114,11 +114,11 @@ export default function HeroSection({ onOpenBooking, onOpenVideo }) {
             <div className="absolute bottom-2 right-0 z-20 text-right bg-gradient-to-l from-[#1d0409]/90 via-[#1d0409]/70 to-transparent pl-6 pr-2 py-2 rounded-lg">
               <div className="font-signature text-[38px] leading-none text-gold-200">Swathi</div>
               <div className="text-[9.5px] tracking-[0.16em] uppercase text-gold-200/85 leading-snug mt-1">
-                Vedic Astrologer
+                Reiki &amp; Tantra Master
                 <br />
                 Vastu Consultant
                 <br />
-                Reiki &amp; Tantra Practitioner
+                Vedic Astrologer
               </div>
             </div>
           </div>
