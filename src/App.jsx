@@ -1,3 +1,4 @@
+import PromoPopup from "./components/PromoPopup";
 import React, { useState, useEffect } from "react";
 import {
   BrowserRouter,
@@ -139,6 +140,8 @@ function AppContent() {
         onClose={() => setActiveBlog(null)}
         onBook={openBooking}
       />
+
+      <PromoPopup onConsult={openBooking} />
     </>
   );
 }
